@@ -10,4 +10,13 @@ html,body{
     
 }
 
+.beer-card{
+    width: 22rem;
+}
 
+.beer-image{
+    width: 6rem;
+    height: 14rem;
+    margin: 10px auto;
+    object-fit: contain;
+}
